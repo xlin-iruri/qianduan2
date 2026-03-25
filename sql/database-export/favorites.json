@@ -1,0 +1,93 @@
+[
+  {
+    "_id": "69415f9a655e7a43ed758fb4",
+    "userId": "693e4a6e5e428c67039e1317",
+    "productId": "693f8a88ff022d3496bda3d8",
+    "productInfo": {
+      "title": "玉兔号登月探测器合金模型",
+      "cover": "/productuploads/edd7063c7e623aab993827c9c5780e3e",
+      "price": 198,
+      "model": "function model(name) {\n  return this[modelDbSymbol].model(name);\n}"
+    },
+    "createdAt": "2025-12-16T13:33:14.814Z",
+    "__v": 0
+  },
+  {
+    "_id": "69415fcb655e7a43ed758fbb",
+    "userId": "693e4a6e5e428c67039e1317",
+    "productId": "693ed2d2ff022d3496bda342",
+    "productInfo": {
+      "title": "长征7号运载火箭模型",
+      "cover": "/productuploads/5cfb73af9796bb671b4294e78ae6548d",
+      "price": 278,
+      "model": "function model(name) {\n  return this[modelDbSymbol].model(name);\n}"
+    },
+    "createdAt": "2025-12-16T13:34:03.632Z",
+    "__v": 0
+  },
+  {
+    "_id": "69440c01002f0b43c8cbd72a",
+    "userId": "69440b6a002f0b43c8cbd6ea",
+    "productId": "693f8a88ff022d3496bda3d8",
+    "productInfo": {
+      "title": "玉兔号登月探测器合金模型",
+      "cover": "/productuploads/edd7063c7e623aab993827c9c5780e3e",
+      "price": 198,
+      "model": "function model(name) {\n  return this[modelDbSymbol].model(name);\n}"
+    },
+    "createdAt": "2025-12-18T14:13:21.340Z",
+    "__v": 0
+  },
+  {
+    "_id": "694d3529a2b3a72bdd198a85",
+    "userId": "694d34cda2b3a72bdd198a2c",
+    "productId": "693f87feff022d3496bda3c1",
+    "productInfo": {
+      "title": "空间站模型",
+      "cover": "/productuploads/60c60fa649c9f400869f3725c9828127",
+      "price": 481,
+      "model": "function model(name) {\n  return this[modelDbSymbol].model(name);\n}"
+    },
+    "createdAt": "2025-12-25T12:59:21.214Z",
+    "__v": 0
+  },
+  {
+    "_id": "694d3f29a2b3a72bdd198c5e",
+    "userId": "694d3ec0a2b3a72bdd198bf8",
+    "productId": "693f87feff022d3496bda3c1",
+    "productInfo": {
+      "title": "空间站模型",
+      "cover": "/productuploads/60c60fa649c9f400869f3725c9828127",
+      "price": 481,
+      "model": "function model(name) {\n  return this[modelDbSymbol].model(name);\n}"
+    },
+    "createdAt": "2025-12-25T13:42:01.941Z",
+    "__v": 0
+  },
+  {
+    "_id": "694d4e6f0fbea96fb5087c1e",
+    "userId": "694d4e090fbea96fb5087bf0",
+    "productId": "693f87feff022d3496bda3c1",
+    "productInfo": {
+      "title": "空间站模型",
+      "cover": "/productuploads/60c60fa649c9f400869f3725c9828127",
+      "price": 481,
+      "model": "function model(name) {\n  return this[modelDbSymbol].model(name);\n}"
+    },
+    "createdAt": "2025-12-25T14:47:11.782Z",
+    "__v": 0
+  },
+  {
+    "_id": "69a244355278bb7b07664bbc",
+    "userId": "69a243545278bb7b07664b21",
+    "productId": "693ed538ff022d3496bda359",
+    "productInfo": {
+      "title": "长征八号合金模型",
+      "cover": "/productuploads/a2b21dae7338f22feadd0db9eac2d3e5",
+      "price": 343,
+      "model": "function model(name) {\n  return this[modelDbSymbol].model(name);\n}"
+    },
+    "createdAt": "2026-02-28T01:26:13.794Z",
+    "__v": 0
+  }
+]

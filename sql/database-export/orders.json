@@ -1,0 +1,274 @@
+[
+  {
+    "_id": "69a243b25278bb7b07664b57",
+    "userId": "69a243545278bb7b07664b21",
+    "orderNumber": "17722418429235673",
+    "products": [
+      {
+        "productId": "693f866eff022d3496bda3b4",
+        "name": "神舟十二号模型合金",
+        "price": 408,
+        "quantity": 1,
+        "image": "/productuploads/e834a65cc367112f59a215efdf3075ab",
+        "_id": "69a243b25278bb7b07664b58"
+      }
+    ],
+    "totalAmount": 408,
+    "status": 3,
+    "address": {
+      "recipient": "aaa",
+      "phone": "15159967998",
+      "province": "1",
+      "city": "1",
+      "district": "1",
+      "detail": "11"
+    },
+    "paymentMethod": 1,
+    "paymentStatus": 1,
+    "createTime": "2026-02-28T01:24:02.923Z",
+    "remark": "",
+    "refundStatus": 3,
+    "statusLog": [
+      {
+        "oldStatus": 1,
+        "newStatus": 2,
+        "updatedBy": null,
+        "updateTime": "2026-02-28T01:24:55.004Z",
+        "remark": "",
+        "_id": "69a243e75278bb7b07664b76"
+      },
+      {
+        "oldStatus": 2,
+        "newStatus": 3,
+        "updatedBy": null,
+        "updateTime": "2026-02-28T01:24:58.875Z",
+        "remark": "",
+        "_id": "69a243ea5278bb7b07664b7c"
+      }
+    ],
+    "__v": 0,
+    "paymentTime": "2026-02-28T01:24:33.018Z",
+    "shippingTime": "2026-02-28T01:24:55.004Z",
+    "completeTime": "2026-02-28T01:24:58.875Z",
+    "refundAmount": 408,
+    "refundReason": "不想要了"
+  },
+  {
+    "_id": "69a4248613125e9e789d60d2",
+    "userId": "69a243545278bb7b07664b21",
+    "orderNumber": "17723649345220086",
+    "products": [
+      {
+        "productId": "693f866eff022d3496bda3b4",
+        "name": "神舟十二号模型合金",
+        "price": 408,
+        "quantity": 1,
+        "image": "/productuploads/e834a65cc367112f59a215efdf3075ab",
+        "_id": "69a4248613125e9e789d60d3"
+      }
+    ],
+    "totalAmount": 408,
+    "status": 4,
+    "address": {
+      "recipient": "aaa",
+      "phone": "15159967998",
+      "province": "1",
+      "city": "1",
+      "district": "1",
+      "detail": "11"
+    },
+    "paymentMethod": 1,
+    "paymentStatus": 1,
+    "createTime": "2026-03-01T11:35:34.522Z",
+    "remark": "",
+    "refundStatus": 2,
+    "statusLog": [],
+    "__v": 0,
+    "paymentTime": "2026-03-01T11:37:08.822Z",
+    "refundAmount": 408,
+    "refundReason": "不想要了",
+    "refundTime": "2026-03-01T11:38:40.714Z"
+  },
+  {
+    "_id": "69a4255713125e9e789d612c",
+    "userId": "69a243545278bb7b07664b21",
+    "orderNumber": "17723651432545944",
+    "products": [
+      {
+        "productId": "693f866eff022d3496bda3b4",
+        "name": "神舟十二号模型合金",
+        "price": 408,
+        "quantity": 1,
+        "image": "/productuploads/e834a65cc367112f59a215efdf3075ab",
+        "_id": "69a4255713125e9e789d612d"
+      }
+    ],
+    "totalAmount": 408,
+    "status": 3,
+    "address": {
+      "recipient": "aaa",
+      "phone": "15159967998",
+      "province": "1",
+      "city": "1",
+      "district": "1",
+      "detail": "11"
+    },
+    "paymentMethod": 1,
+    "paymentStatus": 1,
+    "createTime": "2026-03-01T11:39:03.254Z",
+    "remark": "",
+    "refundStatus": 3,
+    "statusLog": [
+      {
+        "oldStatus": 1,
+        "newStatus": 2,
+        "updateTime": "2026-03-01T12:04:10.182Z",
+        "remark": "已发货，物流公司：圆通速递，运单号：1111",
+        "_id": "69a42b3a050d32027d3169d3"
+      },
+      {
+        "oldStatus": 2,
+        "newStatus": 3,
+        "updatedBy": null,
+        "updateTime": "2026-03-01T12:08:14.313Z",
+        "remark": "",
+        "_id": "69a42c2e987f653b2e47a0f4"
+      }
+    ],
+    "__v": 0,
+    "paymentTime": "2026-03-01T11:39:32.738Z",
+    "refundAmount": 408,
+    "refundReason": "不想要了",
+    "logistics": {
+      "company": "圆通速递",
+      "companyCode": "YTO",
+      "isSigned": false,
+      "lastUpdate": "2026-03-01T12:04:10.182Z",
+      "shippingTime": "2026-03-01T12:04:10.182Z",
+      "traces": [],
+      "trackingNumber": "1111"
+    },
+    "shippingTime": "2026-03-01T12:04:10.182Z",
+    "completeTime": "2026-03-01T12:08:14.313Z"
+  },
+  {
+    "_id": "69a43213a356ab3ba519bb49",
+    "userId": "69a243545278bb7b07664b21",
+    "orderNumber": "17723684039778959",
+    "products": [
+      {
+        "productId": "693f866eff022d3496bda3b4",
+        "name": "神舟十二号模型合金",
+        "price": 408,
+        "quantity": 1,
+        "image": "/productuploads/e834a65cc367112f59a215efdf3075ab",
+        "_id": "69a43213a356ab3ba519bb4a"
+      }
+    ],
+    "totalAmount": 408,
+    "status": 3,
+    "address": {
+      "recipient": "aaa",
+      "phone": "15159967998",
+      "province": "1",
+      "city": "1",
+      "district": "1",
+      "detail": "11"
+    },
+    "paymentMethod": 1,
+    "paymentStatus": 1,
+    "createTime": "2026-03-01T12:33:23.977Z",
+    "remark": "",
+    "refundStatus": 0,
+    "logistics": {
+      "isSigned": false,
+      "traces": [],
+      "company": "德邦快递",
+      "companyCode": "DBKD",
+      "lastUpdate": "2026-03-01T12:34:21.978Z",
+      "shippingTime": "2026-03-01T12:34:21.978Z",
+      "trackingNumber": "1231"
+    },
+    "statusLog": [
+      {
+        "oldStatus": 1,
+        "newStatus": 2,
+        "updateTime": "2026-03-01T12:34:21.978Z",
+        "remark": "已发货，物流公司：德邦快递，运单号：1231",
+        "_id": "69a4324da356ab3ba519bb6a"
+      },
+      {
+        "oldStatus": 2,
+        "newStatus": 3,
+        "updatedBy": null,
+        "updateTime": "2026-03-01T12:37:52.045Z",
+        "remark": "",
+        "_id": "69a433202eac980f7e06f6c7"
+      }
+    ],
+    "__v": 0,
+    "paymentTime": "2026-03-01T12:33:54.719Z",
+    "shippingTime": "2026-03-01T12:34:21.978Z",
+    "completeTime": "2026-03-01T12:37:52.045Z"
+  },
+  {
+    "_id": "69a433857d5ae3f679203e77",
+    "userId": "69a243545278bb7b07664b21",
+    "orderNumber": "17723687736480538",
+    "products": [
+      {
+        "productId": "693f866eff022d3496bda3b4",
+        "name": "神舟十二号模型合金",
+        "price": 408,
+        "quantity": 1,
+        "image": "/productuploads/e834a65cc367112f59a215efdf3075ab",
+        "_id": "69a433857d5ae3f679203e78"
+      }
+    ],
+    "totalAmount": 408,
+    "status": 3,
+    "address": {
+      "recipient": "aaa",
+      "phone": "15159967998",
+      "province": "1",
+      "city": "1",
+      "district": "1",
+      "detail": "11"
+    },
+    "paymentMethod": 1,
+    "paymentStatus": 1,
+    "createTime": "2026-03-01T12:39:33.648Z",
+    "remark": "",
+    "refundStatus": 0,
+    "logistics": {
+      "isSigned": false,
+      "traces": [],
+      "company": "邮政快递包裹",
+      "companyCode": "YZPY",
+      "lastUpdate": "2026-03-01T13:18:14.383Z",
+      "shippingTime": "2026-03-01T12:50:02.656Z",
+      "trackingNumber": "234234"
+    },
+    "statusLog": [
+      {
+        "oldStatus": 1,
+        "newStatus": 2,
+        "updateTime": "2026-03-01T12:50:02.656Z",
+        "remark": "已发货，物流公司：邮政快递包裹，运单号：发射点发生",
+        "_id": "69a435fa87274239f80a2a6c"
+      },
+      {
+        "oldStatus": 2,
+        "newStatus": 3,
+        "updatedBy": null,
+        "updateTime": "2026-03-01T12:59:44.365Z",
+        "remark": "",
+        "_id": "69a43840be2786b52fc7e444"
+      }
+    ],
+    "__v": 0,
+    "paymentTime": "2026-03-01T12:46:12.276Z",
+    "shippingTime": "2026-03-01T12:50:02.656Z",
+    "completeTime": "2026-03-01T12:59:44.365Z"
+  }
+]

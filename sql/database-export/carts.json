@@ -1,0 +1,122 @@
+[
+  {
+    "_id": "69440b85002f0b43c8cbd6f7",
+    "userId": "69440b6a002f0b43c8cbd6ea",
+    "productId": "693f8a88ff022d3496bda3d8",
+    "productName": "玉兔号登月探测器合金模型",
+    "product": {
+      "_id": "693f8a88ff022d3496bda3d8",
+      "title": "玉兔号登月探测器合金模型",
+      "introduction": "1:12 中国玉兔号无人驾驶 月球车航天登月探测器合金模型收藏摆件",
+      "cover": "/productuploads/edd7063c7e623aab993827c9c5780e3e",
+      "category": "probe",
+      "price": 198,
+      "tags": [],
+      "editTime": "2025-12-15T04:11:52.013Z",
+      "createTime": "2025-12-15T04:11:52.013Z",
+      "__v": 0,
+      "sales": 6
+    },
+    "quantity": 2,
+    "createdAt": "2025-12-18T14:11:17.807Z",
+    "updatedAt": "2025-12-18T14:13:34.962Z",
+    "__v": 0
+  },
+  {
+    "_id": "69440b8b002f0b43c8cbd6ff",
+    "userId": "69440b6a002f0b43c8cbd6ea",
+    "productId": "693f7fccff022d3496bda384",
+    "productName": "土星5号",
+    "product": {
+      "_id": "693f7fccff022d3496bda384",
+      "title": "土星5号",
+      "introduction": "阿波罗航天火箭土星5号积木模型成人高难度男孩拼装玩具适用乐高",
+      "cover": "/productuploads/d50108690a2bcf810623e0b36a815479",
+      "category": "rocket",
+      "price": 166,
+      "tags": [],
+      "editTime": "2025-12-15T03:26:04.568Z",
+      "createTime": "2025-12-15T03:26:04.568Z",
+      "__v": 0,
+      "sales": 99
+    },
+    "quantity": 1,
+    "createdAt": "2025-12-18T14:11:23.189Z",
+    "updatedAt": "2025-12-18T14:11:23.189Z",
+    "__v": 0
+  },
+  {
+    "_id": "69a243ae5278bb7b07664b3e",
+    "userId": "69a243545278bb7b07664b21",
+    "productId": "693f866eff022d3496bda3b4",
+    "productName": "神舟十二号模型合金",
+    "product": {
+      "_id": "693f866eff022d3496bda3b4",
+      "title": "神舟十二号模型合金",
+      "introduction": "1:50中国航天神舟十二号模型合金12号载人飞船卫星摆件",
+      "cover": "/productuploads/e834a65cc367112f59a215efdf3075ab",
+      "category": "spaceship",
+      "price": 408,
+      "tags": [],
+      "editTime": "2025-12-25T12:09:30.481Z",
+      "createTime": "2025-12-15T03:54:22.957Z",
+      "__v": 0,
+      "sales": 41,
+      "stock": 41,
+      "rating": 3,
+      "ratingCount": 1
+    },
+    "quantity": 1,
+    "createdAt": "2026-02-28T01:23:58.766Z",
+    "updatedAt": "2026-02-28T01:23:58.769Z",
+    "__v": 0
+  },
+  {
+    "_id": "69a243af5278bb7b07664b43",
+    "userId": "69a243545278bb7b07664b21",
+    "productId": "693f842eff022d3496bda3a0",
+    "productName": "风云四号卫星模型",
+    "product": {
+      "_id": "693f842eff022d3496bda3a0",
+      "title": "风云四号卫星模型",
+      "introduction": "风云四号卫星模型1:30风云4号气象卫星模型合金航天模型纪念品",
+      "cover": "/productuploads/7a8e48344233d91c7be520cb3127e55a",
+      "category": "satellite",
+      "price": 554,
+      "tags": [],
+      "editTime": "2025-12-15T03:44:46.640Z",
+      "createTime": "2025-12-15T03:44:46.640Z",
+      "__v": 0,
+      "sales": 99,
+      "stock": 67
+    },
+    "quantity": 1,
+    "createdAt": "2026-02-28T01:23:59.233Z",
+    "updatedAt": "2026-02-28T01:23:59.234Z",
+    "__v": 0
+  },
+  {
+    "_id": "69a243b05278bb7b07664b49",
+    "userId": "69a243545278bb7b07664b21",
+    "productId": "693ed538ff022d3496bda359",
+    "productName": "长征八号合金模型",
+    "product": {
+      "_id": "693ed538ff022d3496bda359",
+      "title": "长征八号合金模型",
+      "introduction": "1:150长征八号火箭模型长征八号合金模型长征八号运载火箭模型",
+      "cover": "/productuploads/a2b21dae7338f22feadd0db9eac2d3e5",
+      "category": "rocket",
+      "price": 343,
+      "tags": [],
+      "editTime": "2025-12-14T15:18:16.378Z",
+      "createTime": "2025-12-14T15:18:16.378Z",
+      "__v": 0,
+      "sales": 87,
+      "stock": 46
+    },
+    "quantity": 1,
+    "createdAt": "2026-02-28T01:24:00.297Z",
+    "updatedAt": "2026-02-28T01:24:00.297Z",
+    "__v": 0
+  }
+]

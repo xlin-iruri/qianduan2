@@ -1,0 +1,73 @@
+[
+  {
+    "_id": "693bf9c9d1afa91ba4e37049",
+    "username": "admin",
+    "password": "123123",
+    "gender": 0,
+    "introduction": "超级管理员",
+    "avatar": "/avataruploads/293f491a3b6196ae20470fbf725b6e52",
+    "role": 0,
+    "addresses": [
+      {
+        "id": "1772240023675",
+        "name": "dd",
+        "phone": "15159999999",
+        "province": "北京市",
+        "city": "北京市",
+        "district": "东城区",
+        "street": "的",
+        "_id": "1772240023675"
+      }
+    ],
+    "__v": 0
+  },
+  {
+    "_id": "694df3f3115de5c75d49853e",
+    "username": "eee",
+    "password": "123123",
+    "role": 1,
+    "gender": 1,
+    "introduction": "ddd",
+    "avatar": "/avataruploads/debd492b84c2ec37aa01f126680fce17",
+    "addresses": [
+      {
+        "id": "1766716474416",
+        "name": "11",
+        "phone": "13444444444",
+        "province": "北京市",
+        "city": "北京市",
+        "district": "东城区",
+        "street": "223",
+        "_id": "1766716474416"
+      }
+    ],
+    "createdAt": "2025-12-26T02:33:23.501Z",
+    "updatedAt": "2025-12-26T02:33:23.501Z",
+    "__v": 0
+  },
+  {
+    "_id": "69a243545278bb7b07664b21",
+    "username": "aaa",
+    "password": "123123",
+    "role": 1,
+    "gender": 1,
+    "introduction": "ddd",
+    "avatar": "/avataruploads/5f0d0bb97f889d7760fd5a3e348d130e",
+    "addresses": [
+      {
+        "name": "aaa",
+        "phone": "15159967998",
+        "province": "1",
+        "city": "1",
+        "district": "1",
+        "street": "11",
+        "isDefault": false,
+        "id": "1772241789779",
+        "_id": "1772241789779"
+      }
+    ],
+    "createdAt": "2026-02-28T01:22:28.028Z",
+    "updatedAt": "2026-02-28T01:22:28.028Z",
+    "__v": 0
+  }
+]

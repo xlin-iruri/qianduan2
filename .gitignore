@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+
+# Database
+*.db
+*.sqlite
+db/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Runtime data
+data/
+chat_history/
+
+# Embedded git repos (submodules)
+web/web-admin/
+web/web_company/
+
+# Uploads (runtime files)
+public/avataruploads/
+public/productuploads/
+public/reviewuploads/
+uploads/

@@ -1,0 +1,15 @@
+{
+  "name": "shared-components",
+  "version": "1.0.0",
+  "description": "共享组件库",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "components",
+    "shared"
+  ],
+  "author": "",
+  "license": "ISC"
+}
