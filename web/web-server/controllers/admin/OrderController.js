@@ -6,7 +6,7 @@ const OrderController = {
     // 获取订单列表
     getList: async (req, res) => {
         try {
-            const { id, status, userId, role, currentPage = 1, pageSize = 10, searchValue, refundStatus } = req.query;
+            const { id, status, userId, role, currentPage = 1, pageSize = 10, searchValue, refundStatus, username } = req.query;
             
             const parsedCurrentPage = parseInt(currentPage) || 1;
             const parsedPageSize = parseInt(pageSize) || 10;
@@ -63,14 +63,15 @@ const OrderController = {
                 pageSize: parsedPageSize
             });
         
-        const result = await OrderService.getList({ 
-            id, 
-            status: parsedStatus, 
+        const result = await OrderService.getList({
+            id,
+            status: parsedStatus,
             refundStatus: parsedRefundStatus,
             userId: queryUserId,
             currentPage: parsedCurrentPage,
             pageSize: parsedPageSize,
-            searchValue: parsedSearchValue
+            searchValue: parsedSearchValue,
+            username: username || ''
         });
         
         console.log('OrderController.getList - 查询结果:', { total: result.total, dataLength: result.data.length });

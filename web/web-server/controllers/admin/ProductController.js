@@ -36,6 +36,24 @@ const ProductController = {
     },
     // 获取产品列表接口
     getList:async (req,res)=>{
+        // 若显式带了分页/搜索参数，走分页模式，返回 {total, items}
+        const {keyword,page,pageSize} = req.query || {}
+        const hasPagination = (page !== undefined && page !== null && page !== '') ||
+                              (pageSize !== undefined && pageSize !== null && pageSize !== '') ||
+                              (keyword !== undefined && keyword !== null && keyword !== '')
+        if(!req.params.id && hasPagination){
+            const result = await ProductService.getListPaged({
+                keyword: keyword || '',
+                page: page || 1,
+                pageSize: pageSize || 10
+            })
+            res.send({
+                ActionType:"OK",
+                data:result.items,
+                total:result.total
+            })
+            return
+        }
         const result =await ProductService.getList({_id:req.params.id})
         res.send({
             ActionType:"OK",

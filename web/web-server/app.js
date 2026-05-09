@@ -15,6 +15,7 @@ var usersRouter = require('./routes/users');
 const UserRouter = require('./routes/admin/UserRouter');// [后台管理系统]用户相关接口
 const ProductRouter = require('./routes/admin/ProductRouter');// [后台管理系统]产品相关接口
 const OrderRouter = require('./routes/admin/OrderRouter');// [后台管理系统]订单相关接口
+const ReviewRouter = require('./routes/admin/ReviewRouter');// [后台管理系统]评论相关接口
 
 const webProductRouter = require('./routes/web/ProductRouter');// [企业门户网站]产品相关接口
 const webUserRouter = require('./routes/web/UserRouter');// [企业门户网站]用户相关接口
@@ -131,9 +132,10 @@ app.use((req,res,next)=>{
   }
 })
 
-app.use(UserRouter)// 1.用户相关接口  
-app.use(ProductRouter)// 3.产品相关接口 
+app.use(UserRouter)// 1.用户相关接口
+app.use(ProductRouter)// 3.产品相关接口
 app.use(OrderRouter)// 4.[后台]订单相关接口
+app.use(ReviewRouter)// 5.[后台]评论相关接口
 
 // catch 404 and forward to error handler
 app.use(function(req, res, next) {

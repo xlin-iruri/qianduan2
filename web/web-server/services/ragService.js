@@ -3,8 +3,11 @@ const VectorChunkModel = require('../models/VectorChunkModel');
 const KnowledgeDocumentModel = require('../models/KnowledgeDocumentModel');
 const axios = require('axios');
 
-// 智谱 AI API 配置
-const ZHIPU_API_KEY = '66a94410a4bd4c418b48a2e1c15dfa2e.Jpwx0kYfMqjY0L3f';
+// 智谱 AI API 配置（从环境变量读取，避免密钥入库）
+const ZHIPU_API_KEY = process.env.ZHIPU_API_KEY || '';
+if (!ZHIPU_API_KEY) {
+    console.warn('[ragService] 未检测到 ZHIPU_API_KEY 环境变量，RAG 功能将不可用');
+}
 const ZHIPU_API_URL = 'https://open.bigmodel.cn/api/paas/v4/chat/completions';
 const ZHIPU_EMBEDDING_URL = 'https://open.bigmodel.cn/api/paas/v4/embeddings';
 

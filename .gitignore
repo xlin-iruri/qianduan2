@@ -36,12 +36,7 @@ npm-debug.log*
 data/
 chat_history/
 
-# Embedded git repos (submodules)
-web/web-admin/
-web/web_company/
-
-# Uploads (runtime files)
-public/avataruploads/
-public/productuploads/
-public/reviewuploads/
-uploads/
+# Uploads: 仅排除 web-server 自身的运行时上传根目录，
+# public/{avatar,product,review}uploads 下的种子图片需要纳入版本控制
+# 否则 fix-image-paths.js 在新机器上无文件可修
+web/web-server/uploads/

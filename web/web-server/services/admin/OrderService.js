@@ -1,4 +1,5 @@
 const OrderModel = require("../../models/OrderModel");
+const UserModel = require("../../models/UserModel");
 
 // 订单状态流转规则：当前状态 -> 允许转换的状态
 const statusFlowRules = {
@@ -19,53 +20,80 @@ const OrderService = {
         const pageSize = params.pageSize || 10;
         const searchValue = params.searchValue;
         const refundStatus = params.refundStatus;
-        
+        const username = params.username;
+
         let query = {};
-        
+
         console.log('OrderService.getList - 原始参数:', params);
-        
+
         if (id) {
             query._id = id;
         }
-        
+
         if (status !== undefined && status !== null && status !== '') {
             query.status = Number(status);
         }
-        
+
         if (userId) {
             query.userId = userId;
         }
-        
+
         if (refundStatus !== undefined && refundStatus !== null && refundStatus !== '') {
             query.refundStatus = Number(refundStatus);
         }
-        
+
         if (searchValue && searchValue.trim() !== '') {
             const trimmedSearchValue = searchValue.trim();
             console.log('OrderService.getList - 执行搜索:', { trimmedSearchValue, originalSearchValue: searchValue });
-            
+
             query.$or = [
                 { orderNumber: { $regex: trimmedSearchValue, $options: 'i' } },
                 { _id: trimmedSearchValue }
             ];
-            
+
             console.log('OrderService.getList - 添加搜索条件后的查询:', query);
         } else {
             console.log('OrderService.getList - 未执行搜索，searchValue为空或空白:', { searchValue });
         }
-        
+
+        // 按用户名筛选：模糊匹配用户名 -> 得到一组 userId
+        if (username && String(username).trim() !== '') {
+            const kw = String(username).trim();
+            const safeKw = kw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+            const matchedUsers = await UserModel.find(
+                { username: { $regex: safeKw, $options: 'i' } },
+                { _id: 1 }
+            );
+            const matchedIds = matchedUsers.map(u => u._id);
+            if (matchedIds.length === 0) {
+                return { total: 0, data: [] };
+            }
+            query.userId = { $in: matchedIds };
+        }
+
         console.log('OrderService.getList - 构建的查询条件:', query);
-        
+
         const skip = (currentPage - 1) * pageSize;
         const limit = Number(pageSize);
-        
+
         const total = await OrderModel.countDocuments(query);
-        
-        const data = await OrderModel.find(query)
+
+        const rawData = await OrderModel.find(query)
             .sort({ createTime: -1 })
             .skip(skip)
-            .limit(limit);
-        
+            .limit(limit)
+            .populate('userId', 'username');
+
+        // 附加 username 字段方便前端直接展示
+        const data = rawData.map(order => {
+            const obj = order.toObject();
+            if (obj.userId && typeof obj.userId === 'object' && obj.userId.username) {
+                obj.username = obj.userId.username;
+                obj.userId = obj.userId._id;
+            }
+            return obj;
+        });
+
         return {
             total,
             data
